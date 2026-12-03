@@ -1,11 +1,19 @@
 ---
 import "../styles/global.css";
+const isHome = Astro.url.pathname;
+const is2027 = Astro.url.pathname;
+const isAbout = Astro.url.pathname;
 ---
 <section class="container">
-<h1>𓆩♡𓆪2026 moodboard and beyond𓆩♡𓆪</h1>
-<div class="container">
+
+    {isHome == "/" && <h1>𓆩♡𓆪2026 Moodboard𓆩♡𓆪 </h1>}
+    {is2027 == "/2027" && <h1>𓆩♡𓆪2027 Moodboard𓆩♡𓆪</h1> }
+    {isAbout == "/about" && <h1>𓆩♡𓆪About Moodboard𓆩♡𓆪</h1>}
+    
+    <div class="container">
     <nav>
         <ul>
+            <li><a href="/">Home</a></li>
             <li><a href="/2027">2027</a></li>
             <li><a href="/about">About</a></li>
         </ul>
