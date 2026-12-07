@@ -1,5 +1,31 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import Gallery2027 from "../components/Gallery2027.astro";
+import Socials from "../components/Socials.astro";
+import "../styles/global.css";
 ---
 <Layout>
+
+    
 </Layout>
+
+<div id="container">
+    <Gallery2027 />
+    <Socials />
+</div>
+
+<style>
+    #container {
+        background-color: #ffc0cb;
+        font-family:
+            Roboto, "Helvetica Neue", "Arial Nova", "Nimbus Sans", Arial,
+            sans-serif;
+    }
+
+    main {
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        position: relative;
+    }
+</style>
