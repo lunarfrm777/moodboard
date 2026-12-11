@@ -3,6 +3,7 @@ import "../styles/global.css";
 const isHome = Astro.url.pathname;
 const is2027 = Astro.url.pathname;
 const isAbout = Astro.url.pathname;
+const isHomeRoute = true
 ---
 <section>
 
@@ -13,7 +14,7 @@ const isAbout = Astro.url.pathname;
     <div class="container">
         <nav>
             <ul>
-                <li><a href="/">Home</a></li>
+                {!isHomeRoute == "/" ? <li><a href="/">Home</a></li> : <li></li>}
                 <li><a href="/2027">2027</a></li>
                 <li><a href="/about">About</a></li>
             </ul>
